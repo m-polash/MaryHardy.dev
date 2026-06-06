@@ -1,0 +1,416 @@
+.open-sans-normal {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+/* =====================
+   SHARED STYLES
+===================== */
+.secondary-bg {
+    background-color: #FFF8F3;
+}
+
+.text-primary {
+    color: #FD6E0A;
+}
+
+.dark-2 {
+    color: #474747;
+}
+
+.btn-primary {
+    background-color: #FD6E0A;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 5px;
+    cursor: pointer; /* FIX: missing cursor */
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e05e00;
+}
+
+.section-title {
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.section-description {
+    font-size: 18px;
+    color: #757575;
+    line-height: 1.7;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    background-image: url('../images/developer.png'), url('../images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+}
+
+/* =====================
+   NAV
+===================== */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 200px;
+    padding: 20px 0; /* FIX: added padding for breathing room */
+}
+
+.nav-title {
+    font-weight: 800;
+    font-size: 45px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* FIX: was missing, items were packed together */
+}
+
+nav ul li {
+    list-style: none;
+    margin-right: 50px;
+}
+
+nav li a {
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* =====================
+   BANNER
+===================== */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 35px 0 200px;
+}
+
+.banner-content {
+    max-width: 580px;
+}
+
+.banner-greetings {
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.banner-title {
+    font-weight: bold;
+    font-size: 85px;
+    line-height: 1;
+}
+
+/* FIX: banner-description was missing from CSS entirely */
+.banner-description {
+    font-size: 18px;
+    color: #757575;
+    line-height: 1.7;
+    margin: 20px 0 30px 0;
+}
+
+/* FIX: buttons were inline without spacing */
+.banner-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.banner-profile-pic {
+    width: 580px;
+}
+
+/* =====================
+   MAIN
+===================== */
+main {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+main section {
+    margin-top: 130px;
+    margin-bottom: 130px;
+}
+
+/* =====================
+   ABOUT
+===================== */
+.about {
+    border-radius: 10px;
+    padding: 130px 150px;
+    text-align: center;
+}
+
+.about .section-description {
+    margin-bottom: 16px;
+}
+
+.about-items {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.item-title {
+    font-size: 16px;
+    color: #757575;
+    margin-bottom: 6px;
+}
+
+.item-description {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* =====================
+   SKILLS
+===================== */
+.skills-container {
+    display: flex;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.skill {
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+    flex: 1;
+}
+
+.skill img {
+    width: 50px;
+    margin-bottom: 16px;
+}
+
+.skill-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #181818;
+}
+
+.skill-description {
+    font-size: 16px;
+    color: #757575;
+    line-height: 1.6;
+}
+
+/* =====================
+   RESUME
+===================== */
+.resume-container {
+    display: flex;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.resume-column {
+    flex: 1;
+}
+
+.resume-column-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #181818;
+    margin-bottom: 24px;
+}
+
+.experience-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #181818;
+    margin-bottom: 8px;
+}
+
+.experience-sub-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #757575;
+}
+
+.experience-description {
+    color: #757575;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.resume hr {
+    margin: 30px 5px;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.resume-download-cv {
+    margin-top: 50px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    padding: 130px 230px;
+    display: flex;
+    gap: 100px;
+}
+
+.footer-column {
+    width: 50%;
+}
+
+.footer-column .section-title {
+    margin-bottom: 20px;
+}
+
+.footer-column .section-description {
+    margin-bottom: 24px;
+}
+
+/* FIX: social icons missing spacing */
+.social-icons {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.social-icons img {
+    width: 36px;
+    height: 36px;
+    transition: opacity 0.2s;
+}
+
+.social-icons img:hover {
+    opacity: 0.7;
+}
+
+footer input[type="text"],
+footer input[type="email"],
+footer textarea {
+    height: 56px;
+    border-radius: 5px;
+    background-color: white;
+    display: block;
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 24px;
+    border: 1px solid #eee;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    outline: none; /* FIX: removes ugly default focus outline */
+    transition: border-color 0.2s;
+}
+
+footer input[type="text"]:focus,
+footer input[type="email"]:focus,
+footer textarea:focus {
+    border-color: #FD6E0A;
+}
+
+/* FIX: textarea was inheriting height:56px from above — override it */
+footer textarea {
+    height: auto;
+    resize: vertical;
+}
+
+/* =====================
+   RESPONSIVE — MOBILE
+===================== */
+@media screen and (max-width: 576px) {
+
+    .skills-container,
+    .resume-container,
+    .banner,
+    footer,
+    nav,
+    nav>ul,
+    .about-items {
+        flex-direction: column;
+    }
+
+    nav>ul {
+        gap: 20px;
+    }
+
+    .btn-primary {
+        margin-bottom: 20px;
+    }
+
+    .banner {
+        margin: 20px;
+    }
+
+    .banner-title {
+        font-size: 52px;
+    }
+
+    .banner-profile-pic {
+        width: 100%;
+    }
+
+    .header {
+        background-image: none;
+    }
+
+    footer,
+    .about {
+        padding: 40px 20px;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+
+    footer input[type="text"],
+    footer input[type="email"],
+    footer textarea {
+        width: 100%;
+    }
+
+    nav {
+        margin: 0 20px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+}
+
+/* =====================
+   RESPONSIVE — TABLET
+===================== */
+@media screen and (min-width: 576px) and (max-width: 990px) {
+    .banner {
+        flex-direction: column;
+    }
+
+    nav {
+        margin: 0 40px;
+    }
+
+    footer {
+        padding: 60px 40px;
+    }
+
+    .about {
+        padding: 60px 40px;
+    }
+}
